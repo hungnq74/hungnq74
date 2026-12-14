@@ -1,24 +1,24 @@
-<!-- Animated art lives in ./assets — edit the name, tagline and "now:" pill inside assets/header.svg -->
+<!-- Animated art lives in ./assets — edit the name, tagline and status pill inside assets/header.svg -->
 
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Hi, I'm Hung — a human from Viet Nam, dreaming in TypeScript" />
+  <img src="./assets/header.svg" width="100%" alt="Hi, I'm Hung — a human from Viet Nam who likes making things for the web" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2600&pause=1100&color=FFB347&center=true&vCenter=true&width=640&lines=Building+dreamy+little+things+on+the+web;TypeScript+by+day+%C2%B7+Python+by+night;Shipping+playful+in-app+events+%26+mini-games;Professionally+interested+in+sleeping" alt="Building dreamy little things on the web" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2600&pause=1100&color=FFB347&center=true&vCenter=true&width=640&lines=I+make+little+things+for+the+web%3BI+will+absolutely+hide+an+easter+egg%3BSide+quests+are+my+main+quests%3BNaps+count+as+research" alt="I make little things for the web. I will absolutely hide an easter egg. Side quests are my main quests. Naps count as research." />
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<img align="right" width="360" src="./assets/orbit.svg" alt="My stack orbiting a planet: TypeScript, Python, Flutter, Postgres, Swift, Docker" />
+<img align="right" width="360" src="./assets/orbit.svg" alt="A ringed planet with mini-games, motion, stories, side quests, naps, and easter eggs in orbit" />
 
 ### ✦ about me
 
-- 👀 I'm interested in sleeping — it's where the side projects come from
-- 🌱 Currently building playful products with **TypeScript**, **Python** & **Flutter**
-- 🎡 Lately: in-app events and mini-games — lucky wheels, gacha pulls, story viewers
-- 🎨 I sweat the small stuff: easing curves, empty states, design systems
-- ✨ Fun fact: half my repos are named after the sky or dreams
+I like making small things people can play with, like a story you can tap through or a mini-game worth one more round.
+
+I tend to fuss over how a button feels when you tap it, what an app says when there's nothing to show, and where to hide the easter egg.
+
+Most of my side projects are named after the sky or dreams. Make of that what you will.
 
 <br clear="right" />
 
