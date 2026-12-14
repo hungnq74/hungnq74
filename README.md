@@ -10,15 +10,13 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<img align="right" width="360" src="./assets/orbit.svg" alt="A ringed planet with mini-games, motion, stories, side quests, naps, and easter eggs in orbit" />
+<img align="right" width="360" src="./assets/orbit.svg" alt="A ringed planet with daydreams, motion, comets, side quests, naps, and easter eggs in orbit" />
 
 ### ✦ about me
 
-I like making small things people can play with, like a story you can tap through or a mini-game worth one more round.
+I like making little things for the web and fussing over the details. A button should feel good to press, and an empty page deserves a good line.
 
-I tend to fuss over how a button feels when you tap it, what an app says when there's nothing to show, and where to hide the easter egg.
-
-Most of my side projects are named after the sky or dreams. Make of that what you will.
+I keep naming things after the sky or dreams. Apparently I have a theme.
 
 <br clear="right" />
 
