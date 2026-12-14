@@ -10,7 +10,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<img align="right" width="360" src="./assets/orbit.svg" alt="A ringed planet with daydreams, motion, comets, side quests, naps, and easter eggs in orbit" />
+<img align="right" width="360" src="./assets/daydream-orbit.svg" alt="A ringed planet with daydreams, motion, comets, side quests, naps, and easter eggs in orbit" />
 
 ### ✦ about me
 
